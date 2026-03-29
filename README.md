@@ -9,7 +9,7 @@ Producing figures for papers often requires:
 - tedious subplot labeling `(a), (b), ... `
 - ad hoc placement of group/row labels
 
-**mplpaper** provides a minimal, composable toolkit to solve these problems:
+**Mplpaper** provides a minimal, composable toolkit to solve these problems:
 
 - Journal-aware sizing (IEEE, Optica, APS)
 - Consistent style presets via `rcParams`
@@ -19,7 +19,7 @@ Producing figures for papers often requires:
 ## Example Output
 
 A publication-ready figure with consisten sizing, styling, and labeling:
-![Example figure](examples/output/IEEE_labels.pdf)
+![Example figure](examples/output/IEEE_labels.png)
 
 ---
 

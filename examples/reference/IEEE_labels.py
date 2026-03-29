@@ -22,4 +22,4 @@ xpad = -0.02; ypad = 0.04
 add_axes_label(axs[0,:],label="Group 1",loc="left center",xpad=xpad,ypad=ypad)
 add_axes_label(axs[1,:],label="Group 2",loc="left center",xpad=xpad,ypad=ypad)
 
-fig.savefig("./examples/output/IEEE_labels.pdf")
+fig.savefig("./examples/output/IEEE_labels.png")
