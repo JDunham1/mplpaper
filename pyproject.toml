@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mplpaper"
+version = "0.1.0"
+description = "Reusable matplotlib helpers for publication figures"
+requires-python = ">=3.9"
+dependencies = ["matplotlib"]

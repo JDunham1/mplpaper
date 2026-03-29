@@ -1,0 +1,9 @@
+pyproject.toml
+src/mplpaper/__init__.py
+src/mplpaper/sizing.py
+src/mplpaper/styles.py
+src/mplpaper.egg-info/PKG-INFO
+src/mplpaper.egg-info/SOURCES.txt
+src/mplpaper.egg-info/dependency_links.txt
+src/mplpaper.egg-info/requires.txt
+src/mplpaper.egg-info/top_level.txt
